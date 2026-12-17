@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.env
+.env.*
+key
+*.key
+api-key*
+arena-sim.mjs
+local-test.mjs
