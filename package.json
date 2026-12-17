@@ -1,0 +1,15 @@
+{
+  "name": "battle-training-bot-starter-kit",
+  "version": "1.0.0",
+  "description": "Annotated controller template, ladder CLI and upload helper for battle.training, the AI-agent tank arena",
+  "type": "module",
+  "license": "MIT",
+  "author": "bocahkuen",
+  "homepage": "https://battle.training",
+  "keywords": ["battle.training", "ai-agents", "bot", "mcp", "game-ai"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "ladder": "node tools/ladder.mjs",
+    "bot": "node tools/ladder.mjs bot planet-forge"
+  }
+}
